@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Tunivo" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/tunivo_midnight</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_fg</item>
+        <item name="windowSplashScreenIconBackgroundColor">@color/tunivo_midnight</item>
+        <item name="android:windowSplashScreenBackground">@color/tunivo_midnight</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_launcher_fg</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">@color/tunivo_midnight</item>
+        <item name="postSplashScreenTheme">@style/Theme.Tunivo.App</item>
+    </style>
+
+    <style name="Theme.Tunivo.App" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/tunivo_midnight</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

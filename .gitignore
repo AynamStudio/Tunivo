@@ -1,0 +1,27 @@
+.gradle/
+build/
+local.properties
+*.keystore
+*.jks
+keystore.properties
+.idea/
+*.iml
+captures/
+.cxx/
+*.p12
+*.pfx
+*.pem
+*.key
+*.idsig
+keystore.properties
+*.keystore.b64
+signing/
+secrets/
+.env
+.env.*
+!.env.example
+*.aab
+
+# Firebase project config (per environment; see docs/TUNIVO_ANDROID_UPDATE_SYSTEM.md)
+google-services.json
+__pycache__/

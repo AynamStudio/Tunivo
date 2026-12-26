@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="sharedpref" path="tunivo_update.xml" />
+        <exclude domain="database" path="tunivo.db" />
+        <exclude domain="database" path="tunivo.db-wal" />
+        <exclude domain="database" path="tunivo.db-shm" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="sharedpref" path="tunivo_update.xml" />
+        <exclude domain="database" path="tunivo.db" />
+        <exclude domain="database" path="tunivo.db-wal" />
+        <exclude domain="database" path="tunivo.db-shm" />
+    </device-transfer>
+</data-extraction-rules>

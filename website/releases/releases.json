@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "app": {
+    "name": "TUNIVO",
+    "packageId": "com.tunivo.app",
+    "tagline": "Developed with love under AYNAM",
+    "credit": "Made with love by @AmpHitter",
+    "website": "https://tunivo.aynam.in"
+  },
+  "links": {
+    "privacyPolicy": "https://tunivo.aynam.in/privacy",
+    "googlePlay": null,
+    "contactEmail": null,
+    "social": {
+      "instagram": "https://www.instagram.com/amp.hitter",
+      "youtube": "https://www.youtube.com/@devanshlags",
+      "x": "https://x.com/amphitter",
+      "github": "https://github.com/amphitter"
+    }
+  },
+  "minAndroid": { "release": "8.0", "apiLevel": 26 },
+  "signingCertSha256": null,
+  "latest": null,
+  "releases": []
+}
